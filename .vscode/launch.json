@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch CLI",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/StarWarsCodingChallengeCommandLine.App/bin/Debug/net10.0/StarWarsCodingChallengeCommandLine.App.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/StarWarsCodingChallengeCommandLine.App",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "env": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    },
+    {
+      "name": "Launch CLI (with args)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/StarWarsCodingChallengeCommandLine.App/bin/Debug/net10.0/StarWarsCodingChallengeCommandLine.App.dll",
+      "args": ["${input:cliArgs}"],
+      "cwd": "${workspaceFolder}/src/StarWarsCodingChallengeCommandLine.App",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "env": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "cliArgs",
+      "type": "promptString",
+      "description": "Argument to pass to the CLI (e.g. a name)",
+      "default": "Chris"
+    }
+  ]
+}
